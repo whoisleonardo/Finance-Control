@@ -1,0 +1,21 @@
+# Secrets — nunca commitar
+.env
+.env.local
+.env.*.local
+
+# Xcode
+FinanceControl/DerivedData/
+FinanceControl/*.xcodeproj/xcuserdata/
+FinanceControl/*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcuserstate
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Java / Maven
+FinanceControlApi/target/
+FinanceControlApi/*.jar
+
+# Docker
+*.log
